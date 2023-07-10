@@ -1,5 +1,5 @@
-### 🏠 [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
-### ✅ [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template)
+### 🏠 [Homepage](https://github.com/canberkboun9/website/wiki)
+### ✅ [Issue Template](https://github.com/canberkboun9/website/wiki/Issue-Template)
 
 ### 👤 Team Members
 * [Alper Canberk Balcı](https://github.com/canberkboun9)
