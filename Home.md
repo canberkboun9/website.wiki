@@ -1,4 +1,4 @@
-# Welcome to the Wiki!
+# Welcome to the Canberk's Website!
 
 ## 🪁 About the Project and Purpose
 
